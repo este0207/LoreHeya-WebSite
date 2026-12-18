@@ -24,5 +24,5 @@ export async function POST(request: Request) {
   await mkdir(directory, { recursive: true });
   const filename = `${randomUUID()}.${extension}`;
   await writeFile(path.join(directory, filename), bytes, { flag: 'wx' });
-  return NextResponse.json({ path: `/uploads/${filename}` }, { status: 201 });
+  return NextResponse.json({ path: `/api/media/${filename}` }, { status: 201 });
 }

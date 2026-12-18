@@ -1,37 +1,35 @@
+import { readContent } from '@/lib/admin/content';
 import Link from "next/link";
 import { FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
-export default function Footer() {
+export default async function Footer() {
+  const { footer: [copy], navigation } = await readContent();
   const year = new Date().getFullYear();
   return (
     <footer className="site-footer" role="contentinfo">
       <div className="footer-top">
         <div className="footer-col brand">
-          <h3 className="footer-title">Lore Heya Chamane</h3>
-          <p className="footer-tagline">Soins chamaniques & énergétiques · Formations</p>
+          <h3 className="footer-title">{copy.sousTitre}</h3>
+          <p className="footer-tagline">{copy.texte}</p>
         </div>
         <nav aria-label="Pied de page" className="footer-col">
-          <h4 className="footer-heading-1">Navigation</h4>
+          <h4 className="footer-heading-1">{copy.rubrique}</h4>
           <ul className="footer-links">
-            <li><Link href="/formations">Formations</Link></li>
-            <li><Link href="/stages">Stages</Link></li>
-            <li><Link href="/soins">Guidances</Link></li>
-            <li><Link href="/faq">FAQ</Link></li>
-            <li><Link href="/contact">Contact</Link></li>
+            {navigation.map(({ title, buttonLink }, index) => <li key={index}><Link href={buttonLink}>{title}</Link></li>)}
           </ul>
         </nav>
         <div className="footer-col">
-          <h4 className="footer-heading">Contact</h4>
+          <h4 className="footer-heading">{copy.rubrique_2}</h4>
           <ul className="footer-contact">
-            <li><FaEnvelope aria-hidden="true" /> <Link href="/contact">Me contacter</Link></li>
-            <li><FaEnvelope aria-hidden="true" /> <Link href="/contact">Demander un rendez-vous</Link></li>
-            <li><FaMapMarkerAlt aria-hidden="true" /> Roquebrune-sur-Argens · À distance</li>
+            <li><FaEnvelope aria-hidden="true" /> <Link href={copy.lien}>{copy.bouton}</Link></li>
+            <li><FaEnvelope aria-hidden="true" /> <Link href={copy.lien_2}>{copy.bouton_2}</Link></li>
+            <li><FaMapMarkerAlt aria-hidden="true" /> {copy.texte_2}</li>
           </ul>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© {year} Lore Heya. Tous droits réservés.</p>
-        <p className="footer-legal"><Link href="/mentions-legales">Mentions légales</Link></p>
+        <p>© {year} {copy.texte_3}</p>
+        <p className="footer-legal"><Link href={copy.lien_3}>{copy.bouton_3}</Link></p>
       </div>
     </footer>
   );

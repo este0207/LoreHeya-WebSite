@@ -1,19 +1,19 @@
-'use client';
-
+import { readContent } from '@/lib/admin/content';
 import NavBar2 from '../components/NavBar2';
 
-export default function MerciPage() {
+export default async function MerciPage() {
+  const { merci: [copy] } = await readContent();
   return (
     <main>
       <NavBar2 />
       <section className="section">
         <div className="container" style={{ textAlign: 'center' }}>
-          <h1 style={{ margin: 0 }}>Merci pour votre message</h1>
+          <h1 style={{ margin: 0 }}>{copy.titrePrincipal}</h1>
           <p style={{ margin: '8px 0 0' }}>
-            Votre message a bien été envoyé. Je vous répondrai au plus vite.
+            {copy.texte}
           </p>
           <div style={{ marginTop: 16 }}>
-            <a href="/" className="btn btn-primary">Retour à l’accueil</a>
+            <a href={copy.lien} className="btn btn-primary">{copy.bouton}</a>
           </div>
         </div>
       </section>

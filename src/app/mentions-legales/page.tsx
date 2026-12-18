@@ -1,18 +1,17 @@
+import { readContent } from '@/lib/admin/content';
 import Link from "next/link";
 import NavBar2 from "../components/NavBar2";
 
-export default function MentionsLegalesPage() {
-  const updated = new Date("2026-10-15T12:00:00Z");
-  const updatedStr = updated.toLocaleDateString("fr-FR", { year: "numeric", month: "long", day: "numeric" });
-
+export default async function MentionsLegalesPage() {
+  const { mentions: [copy] } = await readContent();
   return (
     <main>
       <NavBar2></NavBar2>
       {/* Hero visuel */}
       <section className="section">
         <div className="container legal-hero">
-          <h1>Mentions légales</h1>
-          <p className="subtitle">Transparence et cadre légal de nos services</p>
+          <h1>{copy.titrePrincipal}</h1>
+          <p className="subtitle">{copy.texte}</p>
         </div>
       </section>
 
@@ -21,68 +20,60 @@ export default function MentionsLegalesPage() {
         <div className="container legal-page">
           <div className="legal-grid">
             <article className="legal-card">
-              <h2>Éditeur du site</h2>
+              <h2>{copy.titreSection}</h2>
               <p>
-                <strong>Nom / Enseigne</strong> : Lore Heya Chamane<br />
-                <strong>Statut</strong> : Entrepreneur individuel<br />
-                <strong>Contact</strong> : via la page <Link href="/contact">Contact</Link>
+                <strong>{copy.intitule}</strong> {copy.texte_2}<br />
+                <strong>{copy.intitule_2}</strong> {copy.texte_3}<br />
+                <strong>{copy.intitule_3}</strong> {copy.texte_4} <Link href={copy.lien}>{copy.bouton}</Link>
               </p>
-              <p><strong>Responsable de publication</strong> : Lore Heya</p>
+              <p><strong>{copy.intitule_4}</strong> {copy.texte_5}</p>
             </article>
 
             <article className="legal-card">
-              <h2>Propriété intellectuelle</h2>
+              <h2>{copy.titreSection_2}</h2>
               <p>
-                L’ensemble des contenus de ce site (textes, images, visuels, logos, éléments graphiques et multimédias)
-                est protégé par le droit de la propriété intellectuelle. Toute reproduction, représentation, modification
-                ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.
+                {copy.texte_6}
               </p>
             </article>
 
             <article className="legal-card">
-              <h2>Données personnelles</h2>
+              <h2>{copy.titreSection_3}</h2>
               <p>
-                Les données transmises via les formulaires (ex. prise de contact) servent uniquement à traiter vos
-                demandes et assurer le suivi. Elles ne sont pas cédées à des tiers non autorisés.
+                {copy.texte_7}
               </p>
               <ul>
-                <li><strong>Base légale</strong> : consentement et/ou intérêt légitime</li>
-                <li><strong>Durée de conservation</strong> : jusqu’à 3 ans après le dernier contact</li>
-                <li><strong>Destinataires</strong> : éditeur et prestataires strictement nécessaires</li>
+                <li><strong>{copy.intitule_5}</strong> {copy.texte_8}</li>
+                <li><strong>{copy.intitule_6}</strong> {copy.texte_9}</li>
+                <li><strong>{copy.intitule_7}</strong> {copy.texte_10}</li>
               </ul>
               <p>
-                Conformément au RGPD, vous disposez d’un droit d’accès, rectification, opposition, effacement,
-                limitation et portabilité. Pour exercer vos droits, rendez-vous sur <Link href="/contact">Contact</Link>.
+                {copy.texte_11} <Link href={copy.lien_2}>{copy.bouton_2}</Link>.
               </p>
             </article>
 
             <article className="legal-card">
-              <h2>Cookies</h2>
+              <h2>{copy.titreSection_4}</h2>
               <p>
-                Cookies strictement nécessaires au fonctionnement (sécurité, accessibilité). Si des cookies de mesure
-                d’audience/tiers sont utilisés, votre consentement est recueilli via un bandeau dédié. Vous pouvez
-                paramétrer votre navigateur pour les refuser.
+                {copy.texte_12}
               </p>
             </article>
 
             <article className="legal-card">
-              <h2>Limitation de responsabilité</h2>
+              <h2>{copy.titreSection_5}</h2>
               <p>
-                Malgré le soin apporté au contenu, l’éditeur ne garantit pas l’exactitude et l’exhaustivité des
-                informations. Les soins proposés ne remplacent pas un suivi médical. En cas d’urgence, appelez le 15 ou le 112.
+                {copy.texte_13}
               </p>
             </article>
 
             <article className="legal-card">
-              <h2>Droit applicable</h2>
+              <h2>{copy.titreSection_6}</h2>
               <p>
-                Les présentes mentions légales sont régies par le droit français. À défaut de résolution amiable,
-                les tribunaux compétents seront saisis conformément aux règles en vigueur.
+                {copy.texte_14}
               </p>
             </article>
           </div>
 
-          <p className="legal-updated">Dernière mise à jour : {updatedStr}</p>
+          <p className="legal-updated">{copy.texte_15}</p>
         </div>
       </section>
     </main>

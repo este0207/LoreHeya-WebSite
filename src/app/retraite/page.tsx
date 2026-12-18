@@ -15,10 +15,10 @@ export default async function Retraite() {
         <p>{retreat.description}</p>
       </section>
       <section className="retraite-dates-section"><div className="retraite-dates-card">
-        <span className="home-eyebrow">Prochainement</span>
+        <span className="home-eyebrow">{retreat.mention}</span>
         <h2>{retreat.noticeTitle || 'Prochaines dates à venir'}</h2>
         <p>{retreat.noticeText}</p>
-        <div className="retraite-dates-actions"><Link href="/contact" className="btn btn-primary">Me contacter</Link><Link href="/faq" className="btn btn-ghost">Questions fréquentes</Link></div>
+        <div className="retraite-dates-actions"><Link href={retreat.lien} className="btn btn-primary">{retreat.bouton}</Link><Link href={retreat.lien_2} className="btn btn-ghost">{retreat.bouton_2}</Link></div>
       </div></section>
     </main>
   );

@@ -1,7 +1,7 @@
 {
   "accueil": [
     {
-      "title": "Voyages en Mongolie",
+      "title": "Voyage en Mongolie",
       "description": "Immersion chamanique au cœur des steppes.",
       "buttonText": "Découvrir le voyage",
       "buttonLink": "/Voyage_Mongolie",
@@ -31,24 +31,15 @@
   ],
   "voyages": [
     {
-      "name": "Mongolie centrale",
-      "title": "Apprenti chaman en Mongolie centrale",
-      "dates": "Du 24 juillet au 7 août 2027",
-      "duration": "15 jours",
-      "image": "/mongolie/531649705_1345710750281118_8245615143585033035_n.jpg",
-      "description": "Une traversée des steppes et des lieux de mémoire, avec cinq jours d’immersion auprès de deux chamanes mongols.",
-      "detailHref": "/Voyage_Mongolie/centrale",
-      "highlights": "Cinq jours d’immersion auprès de deux chamanes mongols\nConsultation personnelle et transmission de techniques de protection énergétique\nRituel du feu et montée à l’ovoo\nVie sous la yourte auprès d’une famille d’éleveurs\nDécouverte des steppes, de Karakorum et des sources chaudes de Tsagaan Sum"
-    },
-    {
       "name": "Altaï",
       "title": "Apprenti chaman dans l’Altaï et fête du Naadam",
       "dates": "Du 9 au 25 juillet 2027",
       "duration": "17 jours",
-      "image": "/mongolie/533405572_1930248241162213_648155219399365275_n.jpg",
+      "image": "/mongolie/Mongolie_8.jpeg",
       "description": "Un itinéraire dans l’ouest mongol, entre Naadam, grands massifs, bivouacs et rencontres nomades.",
       "detailHref": "/Voyage_Mongolie/altai",
-      "highlights": "Participation à la fête du Naadam à Oulan-Bator\nCérémonies face au massif du Tsambagarav\nRituel du feu dans la vallée de Khokh Serkh\nRencontres avec les familles kazakhes de Khovd\nBivouacs et cérémonie au pied des Tavan Bogd"
+      "highlights": "Participation à la fête du Naadam à Oulan-Bator\nCérémonies face au massif du Tsambagarav\nRituel du feu dans la vallée de Khokh Serkh\nRencontres avec les familles kazakhes de Khovd\nBivouacs et cérémonie au pied des Tavan Bogd",
+      "imageAlt": "Altaï"
     }
   ],
   "stages": [
@@ -61,7 +52,9 @@
       "buttonText": "Télécharger l’affiche",
       "buttonLink": "/Affiche_Deconditionnement_v5.png",
       "contactTitle": "Des questions sur le stage ?",
-      "contactText": "Contactez-moi pour les renseignements et les inscriptions."
+      "contactText": "Contactez-moi pour les renseignements et les inscriptions.",
+      "lien": "/contact",
+      "bouton": "Me contacter"
     }
   ],
   "retraites": [
@@ -70,14 +63,19 @@
       "eyebrow": "Séjours immersifs · Suède",
       "description": "Des temps de ressourcement et de transmission au cœur de la nature.",
       "noticeTitle": "Prochaines dates 2027 à venir",
-      "noticeText": "Les nouvelles dates et les informations sur les séjours seront annoncées ici."
+      "noticeText": "Les nouvelles dates et les informations sur les séjours seront annoncées ici.",
+      "mention": "Prochainement",
+      "lien": "/contact",
+      "bouton": "Me contacter",
+      "lien_2": "/faq",
+      "bouton_2": "Questions fréquentes"
     }
   ],
   "presentation": [
     {
       "eyebrow": "Un chemin de transmission",
       "title": "Mon parcours",
-      "story": "Enfant, je voyais l'avenir et les défunts, et ressentais les blessures des autres, sans comprendre qui j'étais ni quoi faire de ces capacités.\nDes années plus tard, quatre chamans traditionnels m’ont reconnue comme « chamane de naissance ». Ils m’ont expliqué que certains ancêtres chamans désignent un descendant comme successeur, appelé à suivre une longue formation pour perpétuer les traditions.\nC'est ainsi qu'a commencé mon enseignement, en France et en Mongolie, sur un chemin que j'ai le sentiment de n'avoir jamais quitté.\nAujourd’hui, à travers mon enseignement, mon rôle est de transmettre et d'intégrer en chacun de nous la sagesse ancestrale des peuples autochtones, en créant un pont entre leurs valeurs profondes et notre monde moderne qui s'en est progressivement éloigné.\nDepuis des millénaires, ces traditions portent une compréhension subtile de l'être humain, de la nature et des lois invisibles qui régissent la vie. Elles nous rappellent l'importance de l'équilibre, du respect du vivant, de l'écoute de l'intuition et de la responsabilité individuelle dans notre évolution.\nEn m'appuyant sur les enseignements du chamanisme sibérien et mongol reçus auprès de différents maîtres chamans, je propose des outils concrets permettant à chacun de se reconnecter à son essence, de guérir ses blessures intérieures et de retrouver sa souveraineté énergétique.\nMon approche ne vise pas à former des chamans, mais à rendre ces connaissances accessibles afin que chacun puisse devenir acteur de sa propre transformation et avancer vers une vie plus consciente, alignée et harmonieuse.\nMon travail consiste ainsi à réintroduire dans notre société moderne les valeurs fondamentales de sagesse, d'équilibre et de respect du vivant, afin de participer à l'émergence d'un monde plus juste, plus conscient et profondément relié à la nature. test",
+      "story": "Enfant, je voyais l'avenir et les défunts, et ressentais les blessures des autres, sans comprendre qui j'étais ni quoi faire de ces capacités.\nDes années plus tard, quatre chamans traditionnels m’ont reconnue comme « chamane de naissance ». Ils m’ont expliqué que certains ancêtres chamans désignent un descendant comme successeur, appelé à suivre une longue formation pour perpétuer les traditions.\nC'est ainsi qu'a commencé mon enseignement, en France et en Mongolie, sur un chemin que j'ai le sentiment de n'avoir jamais quitté.\nAujourd’hui, à travers mon enseignement, mon rôle est de transmettre et d'intégrer en chacun de nous la sagesse ancestrale des peuples autochtones, en créant un pont entre leurs valeurs profondes et notre monde moderne qui s'en est progressivement éloigné.\nDepuis des millénaires, ces traditions portent une compréhension subtile de l'être humain, de la nature et des lois invisibles qui régissent la vie. Elles nous rappellent l'importance de l'équilibre, du respect du vivant, de l'écoute de l'intuition et de la responsabilité individuelle dans notre évolution.\nEn m'appuyant sur les enseignements du chamanisme sibérien et mongol reçus auprès de différents maîtres chamans, je propose des outils concrets permettant à chacun de se reconnecter à son essence, de guérir ses blessures intérieures et de retrouver sa souveraineté énergétique.\nMon approche ne vise pas à former des chamans, mais à rendre ces connaissances accessibles afin que chacun puisse devenir acteur de sa propre transformation et avancer vers une vie plus consciente, alignée et harmonieuse.\nMon travail consiste ainsi à réintroduire dans notre société moderne les valeurs fondamentales de sagesse, d'équilibre et de respect du vivant, afin de participer à l'émergence d'un monde plus juste, plus conscient et profondément relié à la nature.",
       "heroEyebrow": "Soins · Transmission · Voyages",
       "heroTitle": "Harmonie du corps et de l'âme",
       "heroSubtitle": "Réservez une guidance ou découvrez les formations",
@@ -95,24 +93,9 @@
       "bookText": "Mon livre est disponible sur Amazon.",
       "bookLinkText": "Découvrir le livre",
       "bookLink": "https://www.amazon.fr/dp/B0GZFSF16W",
-      "heroImage": "/bg5.jpg"
-    }
-  ],
-  "centrale": [
-    {
-      "title": "Apprenti chaman en Mongolie centrale",
-      "eyebrow": "Voyage initiatique · Mongolie centrale",
-      "description": "Une traversée des steppes et des lieux de mémoire, avec cinq jours d’immersion auprès de deux chamanes mongols.",
-      "dates": "24 juillet – 7 août 2027",
-      "duration": "15 jours",
-      "price": "3 690 €",
-      "group": "9 à 18 personnes",
-      "image": "/mongolie/531649705_1345710750281118_8245615143585033035_n.jpg",
-      "sectionTitle": "Des steppes aux lieux sacrés",
-      "sectionIntro": "Un itinéraire qui associe patrimoine, rencontres nomades, paysages naturels et temps de transmission.",
-      "itinerary": "Premiers repères à Oulan-Bator|Accueil en Mongolie, découverte de la capitale et préparation du départ vers les paysages ouverts de la province de l’Arkhangai.\nKarakorum et les grands paysages|Route à travers les steppes, halte dans les dunes d’Elsen Tasarkhai et visite de Karakorum, ancienne capitale de l’empire mongol, avec le monastère d’Erdene Zuu.\nRencontres et vie nomade|Séjour auprès d’une famille d’éleveurs, découverte du quotidien sous la yourte et temps de repos aux sources chaudes de Tsagaan Sum.\nImmersion auprès de deux chamanes|Cinq jours dans un parc naturel sacré, ponctués de cérémonies, d’une consultation personnelle et de temps de transmission autour des pratiques présentées par les chamanes.\nMontagne, ovoo et retour|Marche vers le temple de Tövkhön, montée à un ovoo et rituel du feu. Le voyage se poursuit autour du lac Ögii avant le retour à Oulan-Bator.",
-      "highlights": "Consultation personnelle auprès d’un chamane.\nDécouverte de techniques de protection énergétique présentées pendant le séjour.\nRituel du feu et montée à l’ovoo.\nMarche vers le temple de Tövkhön et séjour dans les steppes.\nRencontres avec les familles nomades et temps au bord du lac Ögii.",
-      "practical": "Le voyage alterne trajets en véhicule, visites, marche et nuits en hébergement local ou sous la tente selon les étapes. Une marche d’environ trois heures est prévue vers le temple de Tövkhön ; prévoyez des chaussures adaptées et des vêtements pour des conditions météo changeantes.\n\nLe tarif annoncé comprend le vol au départ de Francfort, les transferts, l’hébergement, les repas prévus au programme, l’accompagnement local, l’interprétariat et les activités mentionnées. Assurance, acheminement jusqu’à Francfort et dépenses personnelles sont à prévoir séparément."
+      "heroImage": "/bg5.jpg",
+      "bookEyebrow": "À découvrir",
+      "bookImageAlt": "Couverture du livre de Lore Heya"
     }
   ],
   "altai": [
@@ -124,12 +107,27 @@
       "duration": "17 jours",
       "price": "4 490 €",
       "group": "9 à 18 personnes",
-      "image": "/mongolie/533405572_1930248241162213_648155219399365275_n.jpg",
-      "sectionTitle": "De la fête du Naadam aux montagnes de l’Altaï",
-      "sectionIntro": "Le voyage relie la capitale aux régions reculées de l’ouest, avec des étapes en campement et plusieurs rencontres culturelles.",
+      "image": "/mongolie/Mongolie_2.jpeg",
       "itinerary": "Oulan-Bator et le Naadam|Arrivée dans la capitale et découverte du Naadam, grande fête mongole autour des courses de chevaux, de la lutte et du tir à l’arc.\nVers l’ouest mongol|Vol intérieur vers Khovd puis départ en véhicule à travers les paysages de l’Altaï. Les premiers bivouacs et rencontres avec les familles nomades marquent le début de l’itinérance.\nTsambagarav et vallée de Khokh Serkh|Temps de cérémonie face au massif du Tsambagarav, puis rituel du feu dans la vallée de Khokh Serkh. Une halte à Ölgii permet aussi de découvrir le marché et une famille kazakhe.\nTavan Bogd, les Cinq Saints|Progression vers la vallée de Tsagaan Gol et ses gravures rupestres, puis installation au camp. Des temps d’acclimatation précèdent la cérémonie au pied du massif de Tavan Bogd.\nEnseignements et glaciers|Au camp, temps d’enseignement, méditation et consultation. Une marche plus longue vers le glacier Potanine peut être envisagée selon les conditions et les envies du groupe.\nLacs, familles nomades et retour|Descente vers les lacs Khoton et Khurgan, rencontres avec des familles kazakhes et tuvaines, puis cérémonie de clôture au bord du lac. Retour à Ölgii et vol intérieur vers Oulan-Bator.",
       "highlights": "Participation aux festivités du Naadam à Oulan-Bator.\nCérémonies au Tsambagarav et rituel du feu dans la vallée de Khokh Serkh.\nDécouverte des gravures rupestres de Tsagaan Gol.\nTemps de cérémonie et d’enseignement dans la région de Tavan Bogd.\nRencontres avec des familles kazakhes et tuvaines près des lacs Khoton et Khurgan.",
-      "practical": "Le programme combine vols intérieurs, longues routes, nuits en campement et hébergements en yourte en ville. Les nuits en montagne peuvent être froides, parfois proches de 0 °C. Le camp principal se situe autour de 2 500 m ; l’itinéraire atteint des altitudes supérieures.\n\nUne bonne condition physique est recommandée. Les marches restent adaptables et la randonnée vers le glacier Potanine est indiquée comme une possibilité. Prévoir des vêtements chauds, des chaussures de marche et une protection contre le soleil et le vent.\n\nLe tarif annoncé comprend le vol international au départ de Francfort, les vols intérieurs, les transferts, l’hébergement, les repas prévus, l’accompagnement local, l’interprétariat et les activités du programme. Assurance et dépenses personnelles sont à prévoir séparément."
+      "practical": "Le programme combine vols intérieurs, longues routes, nuits en campement et hébergements en yourte en ville. Les nuits en montagne peuvent être froides, parfois proches de 0 °C. Le camp principal se situe autour de 2 500 m ; l’itinéraire atteint des altitudes supérieures.\n\nUne bonne condition physique est recommandée. Les marches restent adaptables et la randonnée vers le glacier Potanine est indiquée comme une possibilité. Prévoir des vêtements chauds, des chaussures de marche et une protection contre le soleil et le vent.\n\nLe tarif annoncé comprend le vol international au départ de Francfort, les vols intérieurs, les transferts, l’hébergement, les repas prévus, l’accompagnement local, l’interprétariat et les activités du programme. Assurance et dépenses personnelles sont à prévoir séparément.",
+      "lien": "/Voyage_Mongolie",
+      "bouton": "← Retour au voyage",
+      "mention": "Dates",
+      "mention_2": "Durée",
+      "mention_3": "Tarif annoncé",
+      "mention_4": "Groupe",
+      "lien_2": "/contact",
+      "bouton_2": "Demander des informations",
+      "imageAlt": "Montagnes de l’Altaï en Mongolie",
+      "mention_5": "Temps forts",
+      "titreSection": "Montagnes et rencontres",
+      "mention_6": "Repères pratiques",
+      "titreSection_2": "Un voyage itinérant en altitude",
+      "titreSection_3": "Prêt à préparer le départ ?",
+      "texte": "Contactez-nous pour parler du parcours, des bivouacs et de la préparation physique.",
+      "lien_3": "/contact",
+      "bouton_3": "Nous contacter"
     }
   ],
   "faq": [
@@ -187,6 +185,389 @@
       "id": "definition-praticien-chamanisme",
       "question": "Qu'est-ce qu'un praticien en chamanisme ?",
       "answer": "C'est un thérapeute qui se sert des outils du chamanisme pour soigner les autres.\nIl peut avoir plusieurs outils à proposer, il peut avoir toutes les capacités d'un Chaman et est tout aussi légitime.\nLa seule différence est dans l'appellation et la marque dans l'âme."
+    }
+  ],
+  "navigation": [
+    {
+      "title": "Formations",
+      "buttonLink": "/formations"
+    },
+    {
+      "title": "Stages",
+      "buttonLink": "/stages"
+    },
+    {
+      "title": "Guidances",
+      "buttonLink": "/soins"
+    },
+    {
+      "title": "FAQ",
+      "buttonLink": "/faq"
+    },
+    {
+      "title": "Contact",
+      "buttonLink": "/contact"
+    }
+  ],
+  "site": [
+    {
+      "title": "Lore Heya Chamane",
+      "description": "Soins chamaniques, formations, stages et voyages avec Lore Heya.",
+      "marque": "Chamanisme",
+      "lienAccueil": "/"
+    }
+  ],
+  "formations": [
+    {
+      "titrePrincipal": "Formations en chamanisme",
+      "texte": "Ces formations vous sont proposées en visioconférence en direct par petits groupes avec un accompagnement individuel a raison de 2h par semaine. Chacun est libre de choisir la formule en visioconférence ou les stages en fonction de ses disponibilités.",
+      "lien": "/contact",
+      "bouton": "Demander le programme",
+      "lien_2": "/stages",
+      "bouton_2": "Voir les stages",
+      "mention": "Visio en direct",
+      "mention_2": "Distanciel",
+      "mention_3": "Débutant à avancé",
+      "titreSection": "Trois façons de suivre mon enseignement",
+      "texte_2": "En stages en présentiel dans le 06 et dans le 83 ou en retraite chamanique (en Mongolie ou Suède)",
+      "texte_3": "Sur la plateforme de formations, seul·e à son rythme, via des vidéos pré‑enregistrées — voir la section",
+      "lien_3": "https://ecoledechamanisme.teachizy.fr/?fbclid=IwY2xjawMhSCdleHRuA2FlbQIxMQABHlWoY6FFy1X422fKeZ0IHsXekwJeUbHhxtWzfDTNjrf_AU2jrEYgIKeEsvrU_aem_8rnFE32QyzZcQ9ahw2S5cQ",
+      "bouton_3": "Plateforme",
+      "texte_4": "Chaque semaine en visioconférences par petits groupes pendant 14 mois, sur inscription.",
+      "texte_5": "Parce qu’il ne suffit pas d’avoir des capacités pour savoir s’en servir, il est important — si vous vous sentez appelé·e par cette voie — de bien se former afin de connaître les bases solides du chamanisme, pour non seulement nettoyer votre âme avant celle des autres et connaître toutes les protections et protocoles précis de cette pratique, car le chamanisme ne s’improvise pas.",
+      "texte_6": "Cette formation reprend tous les acquis des stages mais développe chacun d’eux en détails en apportant un véritable suivi, entraînements, exercices pratiques chaque semaine par petits groupes en visioconférence.",
+      "titre": "Chamanisme Blanc",
+      "description": "Initiation et soins de l’âme et du corps. Fondamentaux, protections, voyages, recouvrements.",
+      "bouton_4": "Voir le programme",
+      "lien_4": "#programme-blanc",
+      "image": "/bg1.jpg",
+      "titre_2": "Chamanisme Vert",
+      "description_2": "Guérison par les plantes et le peuple de la nature. Talismans, esprits des éléments, cérémonies.",
+      "bouton_5": "Voir le programme",
+      "lien_5": "#programme-vert",
+      "image_2": "/bg2.jpg",
+      "titre_3": "Chamanisme Avancé",
+      "description_3": "Lieux, dégagements, désenvoûtements, protections. Protocoles avancés et maîtrise de la pratique.",
+      "bouton_6": "Voir le programme",
+      "lien_6": "#programme-avance",
+      "image_3": "/bg3.jpg",
+      "titreSection_2": "Modalités & format",
+      "liste": "Groupes à taille humaine pour un suivi personnalisé.\nAlternance de théorie, pratiques guidées, rituels et intégration.\nRencontres d'entraînement & de pratique en présence\nSupports remis: feuilles de cours",
+      "titreSection_3": "Pré-requis & état d'esprit",
+      "liste_2": "Aucun pré-requis pour l'Initiation. Pour les niveaux supérieurs, base pratique souhaitée.\nCadre bienveillant, ancré et respectueux des traditions.\nLe chamanisme ne remplace pas un suivi médical.",
+      "titreSection_4": "Programme Chamanisme Blanc",
+      "texte_7": "Initiation et apprentissage des soins de l’âme et du corps",
+      "sousTitre": "Introduction",
+      "liste_3": "Présentation de la formation, objectifs, programme\nQu'est-ce que le chamanisme, un chaman, les protections pour faire un voyage chamanique\nLes 3 mondes invisibles, initiation au voyage chamanique, rencontre avec son animal de pouvoir\nLe tambour, outils de pouvoir du chaman, utilisation, comment le choisir\nDe Relayeur a Chaman",
+      "sousTitre_2": "Protection de ses Energies",
+      "liste_4": "Structurer ses corps et ses pensées\nSoin d’Auto extraction\nConnexion aux Energies de l’univers\nSoigner les Blessures d’enfance",
+      "sousTitre_3": "Monde du Haut",
+      "liste_5": "Néo Chamanisme et Chamanisme Traditionnel\nMonde du haut, monde des guides spirituels\nDéontologie des soins chamaniques\nLa Posture du guérisseur\nRencontre avec ses ancêtres\nLa loi d’attraction et le sac d’Abondance\nRécupération de ses dons de guérisseur\nSoin de Recouvrements chamaniques",
+      "sousTitre_4": "Protocoles de soins Chamaniques",
+      "liste_6": "Soin de Démembrement chamanique\nLes 9 volontés de l’âme et le sens à notre vie\nGuérison du corps physique\nL’équilibre spirituel\nDémembrement: expérience de l’unité\nLes 5 valeurs\nTravail sur son ombre",
+      "sousTitre_5": "Guérison du Karma",
+      "liste_7": "Découverte de sa mission de vie avec son Maître de Karma\nLes Chemins de Vie\nSoin de Reconnexion familiale\nGarder des Relations stables\nGuérison du Karma actuel\nLa gestion émotionnelle\nLes flammes jumelles: rôle, connexion, mission, soin",
+      "sousTitre_6": "Vies passées / Mort",
+      "liste_8": "Le royaume des morts\nPassage d'âme perdue, reconnaître et aider une âme perdue\nLa valeur du temps et réussir à le gouverner\nGuérison du karma des vies passées\nLibération des liens toxiques\nRituel de mort initiatique",
+      "sousTitre_7": "Soins profonds",
+      "liste_9": "Diagnostique de perte de fragment d’âme\nL’abondance\nGuérison de blessure d'âme, Recouvrement d’âme\nSoin de Recouvrement d’âme sur la mémoire intra‑utérine\nProtocole particulier maladies graves\nNettoyer les effets négatifs des médicaments, vaccins et traitements lourds",
+      "sousTitre_8": "Soins profonds 2",
+      "liste_10": "Extractions chamaniques: Diagnostique\nGuérison dans les 3 temps\nSoin d’Extraction des maladies\nLe corps physique\nRituel de Dégagement du karma familial\nLa structure des pensées\nProtection de la lignée\nLe corps émotionnel",
+      "sousTitre_9": "Renforcer les acquis",
+      "liste_11": "Diagnostic chamanique, protections et déroulement de soin entier\nIntroduction au chamanisme vert, travail avec le peuple de la nature\nTrouver la bonne intention de soin\nEntrainements",
+      "intitule": "Sur 14 mois, 120 euros par mois",
+      "intitule_2": "Certificat de praticien en chamanisme",
+      "titreSection_5": "Programme Chamanisme Vert",
+      "texte_8": "Module facultatif, prérecquis : Avoir suivi le Chamanisme Blanc",
+      "sousTitre_10": "Module 1",
+      "liste_12": "Introduction au chamanisme vert : élément, élémentaire, elemental\nLe monde du milieu et le petit peuple, relation avec le gardien des lieux\nRencontre avec les esprits de la terre\nRencontre avec les esprits de l’air\nRencontre avec les esprits de l’eau",
+      "sousTitre_11": "Module 2",
+      "liste_13": "Structuration de l’eau, les 8 mondes de l’eau, les offrandes au monde de l’eau / Découvrir notre élément principal\nOffrandes : quelle sorte, qui, comment, quand ? Offrandes aux esprits de la nature / Offrandes aux astres : lune, soleil, gardiens des montagnes, respect et communion avec eux (offrandes au lever du soleil…) / Création d’un talisman pour la Terre\nRencontre avec les esprits du feu / structure du feu\nLa cérémonie du feu : quand, comment, pour quelle intention",
+      "sousTitre_12": "Module 3",
+      "liste_14": "Création de talismans chamaniques chargés et Ongod (des ancêtres)\nPlantes de pouvoir\nTravail avec les plantes\nSoin addiction tabac / cannabis",
+      "sousTitre_13": "Module 4",
+      "liste_15": "Pierres de pouvoir\nTravail avec les pierres\nTravail et soins avec les esprits de la nature\nRemise de diplôme",
+      "intitule_3": "Sur 4 mois, 120 euros par mois",
+      "titreSection_6": "Programme Chamanisme Avancé",
+      "texte_9": "Module facultatif, prérecquis : Avoir suivi le Chamanisme Blanc & Vert",
+      "sousTitre_14": "Module 1",
+      "liste_16": "Diagnostique de dégagement des lieux\nFermeture des vortex\nDégagement des mémoires négatives dans un lieu\nDégagement des âmes perdues récalcitrantes",
+      "sousTitre_15": "Module 2",
+      "liste_17": "Problèmes telluriques\nRetrait d'Entités dans un lieu ou sur un objet\nNettoyage du feu bleu - Royaume des morts\nProtection des lieux",
+      "sousTitre_16": "Module 3",
+      "liste_18": "Diagnostique de magie noire\nDésenvoûtement Rituels\nDésenvoûtement Soin\nDégagement des malédictions",
+      "sousTitre_17": "Module 4",
+      "liste_19": "Activation des talents dans l'ADN\nMédecine des 4 éléments\nCouper Les égrégores et les pactes des autres vies\nRetrait d'Entités sur les lignées",
+      "sousTitre_18": "Module 5",
+      "liste_20": "Protection des ancêtres\nHolly Room Oracles/ Relayeurs\nTalismans de protection ONGON\nRemise de diplôme",
+      "intitule_4": "Sur 5 mois, 120 euros par mois",
+      "titre_4": "Platon",
+      "description_4": "On ne peut guérir la partie sans soigner le tout.\nOn ne doit pas soigner le corps séparé de l'âme, et pour que l'esprit et le corps retrouvent la santé, il faut commencer par soigner l'âme.",
+      "texte_10": "Cette formation est destinée aux personnes souhaitant s'investir vers un réel changement de vie dans la spiritualité du chamanisme au quotidien, aux thérapeutes souhaitant compléter leurs soins ou aux personnes appelées à réaliser leur mission de vie en tant que chaman.",
+      "titreSection_7": "Prochaines sessions",
+      "question": "Initiation – prochain cycle",
+      "texte_11": "Nouvelle session Septembre 2026",
+      "titreSection_8": "Questions fréquentes",
+      "question_2": "Est-ce adapté aux débutants ?",
+      "texte_12": "Oui pour le module Initiation. Les niveaux suivants demandent une base pratique.",
+      "question_3": "Comment se déroule une journée type ?",
+      "texte_13": "Accueil, ancrage, transmissions, pratiques guidées, rituel(s), temps d'intégration et questions.",
+      "question_4": "Proposez-vous un accompagnement individuel ?",
+      "texte_14": "Oui, voir la page Soins pour un suivi personnalisé complémentaire.",
+      "sousTitre_19": "Envie de rejoindre un parcours ?",
+      "texte_15": "Écrivez-moi pour recevoir les dates, le programme et les modalités d'inscription.",
+      "lien_7": "/contact",
+      "bouton_7": "Me contacter"
+    }
+  ],
+  "soins": [
+    {
+      "titrePrincipal": "Guidance chamaniques & énergétiques",
+      "texte": "Des accompagnements pour réharmoniser le corps et l'esprit, libérer les blocages et retrouver un ancrage profond.",
+      "lien": "/contact",
+      "bouton": "Prendre rendez-vous",
+      "lien_2": "/faq",
+      "bouton_2": "Questions fréquentes",
+      "mention": "À distance",
+      "mention_2": "Adultes & ados",
+      "titre": "Guidance des oracles à Distance",
+      "description": "Guidance de mes guides sur une ou plusieurs problématiques que vous rencontrez. Je m'entretiens avec mes guides, reçois vos messages puis vous envoie le compte rendu ecrit.",
+      "bouton_3": "Réserver",
+      "lien_3": "/contact",
+      "image": "/bg2.jpg",
+      "titreSection": "Déroulement d’une séance",
+      "intitule": "Échange",
+      "texte_2": "— nous posons l’intention et vos besoins du moment.",
+      "intitule_2": "Guidance",
+      "texte_3": "— réception de messages de mes guides, interprétation et retranscription écrite.",
+      "intitule_3": "Intégration",
+      "texte_4": "— temps d’accueil, hydratation, recommandations personnalisées.",
+      "intitule_4": "Suivi",
+      "texte_5": "— si besoin, proposition d’un accompagnement ou d’exercices.",
+      "titreSection_2": "Tarifs & durée",
+      "sousTitre": "Guidance de mes guides",
+      "texte_6": "70€ · 1h30",
+      "titreSection_3": "Contre-indications",
+      "liste": "Ne remplace pas un suivi médical. En cas d’urgence, appelez le 15.\nGrossesse.\nPathologies lourdes: travail en complémentarité uniquement.",
+      "titreSection_4": "Questions fréquentes",
+      "question": "Combien de séances faut-il ?",
+      "texte_7": "Selon votre besoin: parfois 1 à 3 séances suffisent, d’autres fois un accompagnement sur quelques semaines est recommandé.",
+      "question_2": "À quelle fréquence ?",
+      "texte_8": "Comptez 4 semaines d’intégration.",
+      "question_3": "Est-ce adapté aux enfants ?",
+      "texte_9": "Oui dès le plus jeune âge",
+      "sousTitre_2": "Prêt·e à faire ce pas pour vous ?",
+      "texte_10": "Je vous accueille avec douceur et clarté. Parlons de votre besoin.",
+      "lien_4": "/contact",
+      "bouton_4": "Prendre rendez-vous"
+    }
+  ],
+  "mentions": [
+    {
+      "titrePrincipal": "Mentions légales",
+      "texte": "Transparence et cadre légal de nos services",
+      "titreSection": "Éditeur du site",
+      "intitule": "Nom / Enseigne",
+      "texte_2": ": Lore Heya Chamane",
+      "intitule_2": "Statut",
+      "texte_3": ": Entrepreneur individuel",
+      "intitule_3": "Contact",
+      "texte_4": ": via la page",
+      "lien": "/contact",
+      "bouton": "Contact",
+      "intitule_4": "Responsable de publication",
+      "texte_5": ": Lore Heya",
+      "titreSection_2": "Propriété intellectuelle",
+      "texte_6": "L’ensemble des contenus de ce site (textes, images, visuels, logos, éléments graphiques et multimédias) est protégé par le droit de la propriété intellectuelle. Toute reproduction, représentation, modification ou diffusion, totale ou partielle, sans autorisation écrite préalable est interdite.",
+      "titreSection_3": "Données personnelles",
+      "texte_7": "Les données transmises via les formulaires (ex. prise de contact) servent uniquement à traiter vos demandes et assurer le suivi. Elles ne sont pas cédées à des tiers non autorisés.",
+      "intitule_5": "Base légale",
+      "texte_8": ": consentement et/ou intérêt légitime",
+      "intitule_6": "Durée de conservation",
+      "texte_9": ": jusqu’à 3 ans après le dernier contact",
+      "intitule_7": "Destinataires",
+      "texte_10": ": éditeur et prestataires strictement nécessaires",
+      "texte_11": "Conformément au RGPD, vous disposez d’un droit d’accès, rectification, opposition, effacement, limitation et portabilité. Pour exercer vos droits, rendez-vous sur",
+      "lien_2": "/contact",
+      "bouton_2": "Contact",
+      "titreSection_4": "Cookies",
+      "texte_12": "Cookies strictement nécessaires au fonctionnement (sécurité, accessibilité). Si des cookies de mesure d’audience/tiers sont utilisés, votre consentement est recueilli via un bandeau dédié. Vous pouvez paramétrer votre navigateur pour les refuser.",
+      "titreSection_5": "Limitation de responsabilité",
+      "texte_13": "Malgré le soin apporté au contenu, l’éditeur ne garantit pas l’exactitude et l’exhaustivité des informations. Les soins proposés ne remplacent pas un suivi médical. En cas d’urgence, appelez le 15 ou le 112.",
+      "titreSection_6": "Droit applicable",
+      "texte_14": "Les présentes mentions légales sont régies par le droit français. À défaut de résolution amiable, les tribunaux compétents seront saisis conformément aux règles en vigueur.",
+      "texte_15": "Dernière mise à jour : 15 octobre 2026"
+    }
+  ],
+  "merci": [
+    {
+      "titrePrincipal": "Merci pour votre message",
+      "texte": "Votre message a bien été envoyé. Je vous répondrai au plus vite.",
+      "lien": "/",
+      "bouton": "Retour à l’accueil"
+    }
+  ],
+  "contact": [
+    {
+      "email": "loreia.bionature@yahoo.fr",
+      "localisation": "Roquebrune-sur-Argens, France",
+      "champsObligatoires": "Merci de remplir les champs obligatoires.",
+      "confirmation": "Message envoyé. Redirection…",
+      "envoi": "Envoi…",
+      "envoyer": "Envoyer",
+      "erreur": "Envoi impossible pour le moment.",
+      "erreurServeur": "Une erreur est survenue.",
+      "titrePrincipal": "Contact",
+      "texte": "Une question, une inscription, un besoin spécifique ? Écrivez-moi.",
+      "libelle": "Nom complet *",
+      "exemple": "Votre nom",
+      "libelle_2": "Email *",
+      "exemple_2": "vous@exemple.com",
+      "libelle_3": "Objet",
+      "exemple_3": "Sujet de votre demande",
+      "libelle_4": "Message *",
+      "exemple_4": "Votre message",
+      "bouton": "Envoyer via votre messagerie",
+      "titre": "Localisation",
+      "texte_2": "Basée à Roquebrune‑sur‑Argens (83). Rendez-vous sur demande."
+    }
+  ],
+  "avis": [
+    {
+      "titrePrincipal": "FAQ",
+      "texte": "Retrouvez ici les réponses aux questions les plus fréquentes.",
+      "titreSection": "Commentaires & avis",
+      "libelle": "Votre nom (optionnel)",
+      "exemple": "Ex: Jeanne",
+      "libelle_2": "Votre note",
+      "libelle_3": "Votre commentaire",
+      "exemple_2": "Partagez votre expérience.",
+      "bouton": "Publier",
+      "chargement": "Chargement…",
+      "aucunAvis": "Aucun avis pour le moment",
+      "anonyme": "Anonyme",
+      "moyenne": "Moyenne:",
+      "unite": "avis"
+    }
+  ],
+  "mongolie": [
+    {
+      "mention": "Voyage initiatique · été 2027",
+      "titrePrincipal": "La Mongolie, au rythme de ses traditions",
+      "texte": "Un itinéraire pour rencontrer les chamanes mongols, découvrir les grands espaces et vivre une immersion au cœur des steppes.",
+      "lien": "#voyages-2027",
+      "bouton": "Découvrir le voyage",
+      "mention_2": "Le départ",
+      "titreSection": "L’Altaï en juillet 2027",
+      "texte_2": "Retrouvez les dates et les temps forts du voyage. Le programme détaillé présente les étapes et les informations pratiques.",
+      "rubrique": "Temps forts du programme",
+      "bouton_2": "Programme détaillé",
+      "sousTitre": "Une question sur le voyage de 2027 ?",
+      "texte_3": "Écrivez-moi pour échanger sur le programme et votre projet de départ.",
+      "lien_2": "/contact",
+      "bouton_3": "Me contacter"
+    }
+  ],
+  "gallery": [
+    {
+      "image": "/mongolie/Mongolie_1.jpeg",
+      "imageAlt": "Personne en tenue traditionnelle avec un tambour"
+    },
+    {
+      "image": "/mongolie/Mongolie_2.jpeg",
+      "imageAlt": "Tambour près du feu"
+    },
+    {
+      "image": "/mongolie/Mongolie_3.jpeg",
+      "imageAlt": "Feu de camp à la nuit tombée"
+    },
+    {
+      "image": "/mongolie/Mongolie_4.jpeg",
+      "imageAlt": "Danse dans la prairie"
+    },
+    {
+      "image": "/mongolie/Mongolie_5.jpeg",
+      "imageAlt": "Deux personnes devant un troupeau"
+    },
+    {
+      "image": "/mongolie/Mongolie_6.jpeg",
+      "imageAlt": "Charpente intérieure d’une yourte"
+    },
+    {
+      "image": "/mongolie/Mongolie_7.jpeg",
+      "imageAlt": "Tenue de cérémonie dans la steppe"
+    },
+    {
+      "image": "/mongolie/Mongolie_8.jpeg",
+      "imageAlt": "Tentes au pied des montagnes"
+    },
+    {
+      "image": "/mongolie/Mongolie_9.jpeg",
+      "imageAlt": "Oiseau en vol au-dessus des sommets"
+    },
+    {
+      "image": "/mongolie/Mongolie_10.jpeg",
+      "imageAlt": "Cheval dans la plaine"
+    },
+    {
+      "image": "/mongolie/Mongolie_11.jpeg",
+      "imageAlt": "Chèvres dans un enclos"
+    },
+    {
+      "image": "/mongolie/Mongolie_12.jpeg",
+      "imageAlt": "Campement dans la vallée"
+    },
+    {
+      "image": "/mongolie/Mongolie_13.jpeg",
+      "imageAlt": "Yourtes au crépuscule"
+    },
+    {
+      "image": "/mongolie/Mongolie_14.jpeg",
+      "imageAlt": "Groupe en habits traditionnels"
+    },
+    {
+      "image": "/mongolie/Mongolie_15.jpeg",
+      "imageAlt": "Yak au pâturage"
+    },
+    {
+      "image": "/mongolie/Mongolie_16.jpeg",
+      "imageAlt": "Balade à cheval"
+    },
+    {
+      "image": "/mongolie/Mongolie_17.jpeg",
+      "imageAlt": "Rassemblement autour du feu"
+    },
+    {
+      "image": "/mongolie/Mongolie_18.jpeg",
+      "imageAlt": "Préparation du repas en plein air"
+    },
+    {
+      "image": "/mongolie/Mongolie_19.jpeg",
+      "imageAlt": "Minibus dans la steppe"
+    },
+    {
+      "image": "/mongolie/Mongolie_20.jpeg",
+      "imageAlt": "Statue d’un homme assis"
+    },
+    {
+      "image": "/mongolie/Mongolie_21.jpeg",
+      "imageAlt": "Statue dorée dans un temple"
+    }
+  ],
+  "footer": [
+    {
+      "sousTitre": "Lore Heya Chamane",
+      "texte": "Soins chamaniques & énergétiques · Formations",
+      "rubrique": "Navigation",
+      "rubrique_2": "Contact",
+      "lien": "/contact",
+      "bouton": "Me contacter",
+      "lien_2": "/contact",
+      "bouton_2": "Demander un rendez-vous",
+      "texte_2": "Roquebrune-sur-Argens · À distance",
+      "texte_3": "Lore Heya. Tous droits réservés.",
+      "lien_3": "/mentions-legales",
+      "bouton_3": "Mentions légales"
     }
   ]
 }

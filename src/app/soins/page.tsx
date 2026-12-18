@@ -1,27 +1,26 @@
-'use client';
-
+import { readContent } from '@/lib/admin/content';
 import Card from "../components/Card";
 import Link from "next/link";
 import NavBar2 from "../components/NavBar2";
 
-export default function SoinsPage() {
+export default async function SoinsPage() {
+  const { soins: [copy] } = await readContent();
   return (
     <main>
       <NavBar2 />
       {/* Hero */}
       <section className="soins-hero">
-        <h1>Guidance chamaniques & énergétiques</h1>
+        <h1>{copy.titrePrincipal}</h1>
         <p>
-          Des accompagnements pour réharmoniser le corps et l'esprit, libérer les blocages
-          et retrouver un ancrage profond.
+          {copy.texte}
         </p>
         <div className="soins-hero-actions">
-          <a href="/contact" className="btn btn-primary">Prendre rendez-vous</a>
-          <Link href="/faq" className="btn btn-ghost">Questions fréquentes</Link>
+          <a href={copy.lien} className="btn btn-primary">{copy.bouton}</a>
+          <Link href={copy.lien_2} className="btn btn-ghost">{copy.bouton_2}</Link>
         </div>
         <div className="badges">
-          <span className="pill">À distance</span>
-          <span className="pill">Adultes & ados</span>
+          <span className="pill">{copy.mention}</span>
+          <span className="pill">{copy.mention_2}</span>
         </div>
       </section>
 
@@ -30,12 +29,12 @@ export default function SoinsPage() {
         <div className="container">
           <div className="CardContainer">
             <Card
-              title="Guidance des oracles à Distance"
-              description="Guidance de mes guides sur une ou plusieurs problématiques que vous rencontrez. Je m'entretiens avec mes guides, reçois vos messages puis vous envoie le compte rendu ecrit."
-              buttonText="Réserver"
-              buttonLink="/contact"
+              title={copy.titre}
+              description={copy.description}
+              buttonText={copy.bouton_3}
+              buttonLink={copy.lien_3}
               isDark={true}
-              backgroundImage="/bg2.jpg"
+              backgroundImage={copy.image}
             />
           </div>
         </div>
@@ -44,19 +43,19 @@ export default function SoinsPage() {
       {/* Déroulement d’une séance */}
       <section className="section">
         <div className="container flow">
-          <h2>Déroulement d’une séance</h2>
+          <h2>{copy.titreSection}</h2>
           <ol className="steps">
             <li>
-              <strong>Échange</strong> — nous posons l’intention et vos besoins du moment.
+              <strong>{copy.intitule}</strong> {copy.texte_2}
             </li>
             <li>
-              <strong>Guidance</strong> — réception de messages de mes guides, interprétation et retranscription écrite.
+              <strong>{copy.intitule_2}</strong> {copy.texte_3}
             </li>
             <li>
-              <strong>Intégration</strong> — temps d’accueil, hydratation, recommandations personnalisées.
+              <strong>{copy.intitule_3}</strong> {copy.texte_4}
             </li>
             <li>
-              <strong>Suivi</strong> — si besoin, proposition d’un accompagnement ou d’exercices.
+              <strong>{copy.intitule_4}</strong> {copy.texte_5}
             </li>
           </ol>
         </div>
@@ -65,11 +64,11 @@ export default function SoinsPage() {
       {/* Tarifs & durée */}
       <section className="section">
         <div className="container">
-          <h2>Tarifs & durée</h2>
+          <h2>{copy.titreSection_2}</h2>
           <div className="price-grid">
             <div className="price-card">
-              <h3>Guidance de mes guides</h3>
-              <p className="price">70€ · 1h30</p>
+              <h3>{copy.sousTitre}</h3>
+              <p className="price">{copy.texte_6}</p>
             </div>
           </div>
         </div>
@@ -79,12 +78,8 @@ export default function SoinsPage() {
       <section className="section">
         <div className="container grid-2">
           <div>
-            <h2>Contre-indications</h2>
-            <ul className="list">
-              <li>Ne remplace pas un suivi médical. En cas d’urgence, appelez le 15.</li>
-              <li>Grossesse.</li>
-              <li>Pathologies lourdes: travail en complémentarité uniquement.</li>
-            </ul>
+            <h2>{copy.titreSection_3}</h2>
+            <ul className="list">{copy.liste.split('\n').filter(Boolean).map((line, i) => <li key={i}>{line}</li>)}</ul>
           </div>
         </div>
       </section>
@@ -92,19 +87,19 @@ export default function SoinsPage() {
       {/* FAQ simple */}
       <section className="section">
         <div className="container">
-          <h2>Questions fréquentes</h2>
+          <h2>{copy.titreSection_4}</h2>
           <div className="faq">
             <details>
-              <summary>Combien de séances faut-il ?</summary>
-              <p>Selon votre besoin: parfois 1 à 3 séances suffisent, d’autres fois un accompagnement sur quelques semaines est recommandé.</p>
+              <summary>{copy.question}</summary>
+              <p>{copy.texte_7}</p>
             </details>
             <details>
-              <summary>À quelle fréquence ?</summary>
-              <p>Comptez 4 semaines d’intégration.</p>
+              <summary>{copy.question_2}</summary>
+              <p>{copy.texte_8}</p>
             </details>
             <details>
-              <summary>Est-ce adapté aux enfants ?</summary>
-              <p>Oui dès le plus jeune âge</p>
+              <summary>{copy.question_3}</summary>
+              <p>{copy.texte_9}</p>
             </details>
           </div>
         </div>
@@ -114,10 +109,10 @@ export default function SoinsPage() {
       <section className="section">
         <div className="container cta-banner">
           <div className="cta-banner-content">
-            <h3>Prêt·e à faire ce pas pour vous ?</h3>
-            <p>Je vous accueille avec douceur et clarté. Parlons de votre besoin.</p>
+            <h3>{copy.sousTitre_2}</h3>
+            <p>{copy.texte_10}</p>
           </div>
-          <a href="/contact" className="btn btn-primary">Prendre rendez-vous</a>
+          <a href={copy.lien_4} className="btn btn-primary">{copy.bouton_4}</a>
         </div>
       </section>
     </main>

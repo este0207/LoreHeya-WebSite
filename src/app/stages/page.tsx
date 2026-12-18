@@ -21,7 +21,7 @@ export default async function StagesPage() {
       </section>
       <section className="section"><div className="container cta-banner">
         <div className="cta-banner-content"><h3>{stage.contactTitle || 'Des questions sur le stage ?'}</h3><p>{stage.contactText || 'Contactez-moi pour les renseignements et les inscriptions.'}</p></div>
-        <Link href="/contact" className="btn btn-primary">Me contacter</Link>
+        <Link href={stage.lien} className="btn btn-primary">{stage.bouton}</Link>
       </div></section>
     </main>
   );

@@ -23,9 +23,9 @@ export default async function Page() {
           </div>
 
           <aside className="book-feature" aria-label="Le livre de Lore Heya">
-            <div className="book-cover-wrap"><img src={presentation.bookImage || '/livre.jpg'} alt="Couverture du livre de Lore Heya" className="book-cover" /></div>
+            <div className="book-cover-wrap"><img src={presentation.bookImage || '/livre.jpg'} alt={presentation.bookImageAlt} className="book-cover" /></div>
             <div className="book-feature-copy">
-              <span className="home-eyebrow">À découvrir</span><h3>{presentation.bookTitle || 'Lire mon histoire'}</h3>
+              <span className="home-eyebrow">{presentation.bookEyebrow}</span><h3>{presentation.bookTitle || 'Lire mon histoire'}</h3>
               <p>{presentation.bookText || 'Mon livre est disponible sur Amazon.'}</p>
               <a href={presentation.bookLink || 'https://www.amazon.fr/dp/B0GZFSF16W'} target="_blank" rel="noopener noreferrer" className="home-text-link">{presentation.bookLinkText || 'Découvrir le livre'} <span aria-hidden="true">↗</span></a>
             </div>

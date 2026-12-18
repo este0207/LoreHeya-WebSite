@@ -37,7 +37,7 @@ const Card: React.FC<CardProps> = ({
       {backgroundImage && (
         <Image
           src={backgroundImage}
-          alt="Card Background"
+          alt=""
           fill
           style={{ objectFit: 'cover', zIndex: 0, objectPosition: backgroundPosition }} // Ajouté objectPosition
           className="card-bg-image"

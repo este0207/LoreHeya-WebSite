@@ -1,4 +1,4 @@
-import NavBar from "./NavBar";
+import NavBar2 from "./NavBar2";
 import Image from 'next/image';
 
 type HeaderContent = { heroEyebrow?: string; heroTitle?: string; heroSubtitle?: string; heroPrimary?: string; heroPrimaryLink?: string; heroSecondary?: string; heroSecondaryLink?: string; heroImage?: string };
@@ -14,7 +14,7 @@ export default function Header({ content = {} }: { content?: HeaderContent }) {
                 className="home-hero-image"
                 priority
             />
-            <NavBar />
+            <NavBar2 home />
 
             <div className="header-cta">
                 <span className="hero-eyebrow">{content.heroEyebrow || 'Soins · Transmission · Voyages'}</span>
